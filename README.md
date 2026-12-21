@@ -32,9 +32,9 @@ python3 -m http.server 4173
 ## Deployment
 
 - 공개 도메인: `mes.jisong.dev`
-- 호스팅: Cloudflare Pages 프로젝트 `mes-jisong-dev`
+- 호스팅: Cloudflare Worker 정적 자산 `mes-jisong-dev` (`wrangler.jsonc`)
 - 저장소: `jsbang01357/mes.jisong.dev` (`main`)
-- PDF: `downloads/MESbook.pdf` (Pages 한도 초과로 `_redirects`가 GitHub 원본으로 연결)
+- PDF: `downloads/MESbook.pdf` (25MiB 한도 초과로 `_redirects`가 GitHub 원본으로 연결)
 - 책 원천과 생성 원고: `book/`
 
 정확한 배포 명령은 `DEPLOYMENT.md`를 참고합니다.
