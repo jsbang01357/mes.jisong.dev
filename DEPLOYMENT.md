@@ -10,7 +10,7 @@
 
 이 Worker는 Git과 연결되어 있지 않습니다. `main` 푸시는 저장소만 갱신하며 사이트를 자동 배포하지 않습니다.
 
-이전 주소 `mes.medicalframe.ai`(Pages 프로젝트 `mes-medicalframe-ai`)는 2026-12-21 폐기했습니다.
+이전 주소 `mes.medicalframe.ai`(Pages 프로젝트 `mes-medicalframe-ai`)는 2026-12-21 폐기했습니다(도메인·DNS·Pages 프로젝트 모두 삭제).
 
 ## 정적 배포 산출물
 
