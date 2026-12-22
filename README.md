@@ -21,7 +21,7 @@ python3 00_management/scripts/build_book.py
 bash 00_management/scripts/build_all.sh
 ```
 
-`build_all.sh`는 Pandoc과 Microsoft Word PDF 내보내기에 의존합니다. 빌드 후 공개 PDF를 갱신하려면 `book/output/MESbook.pdf`를 `downloads/MESbook.pdf`로 복사합니다.
+`build_all.sh`는 Pandoc과 Microsoft Word PDF 내보내기에 의존합니다. 공개 PDF(`downloads/MESbook.pdf`)는 2026-12-22부터 공통 조판기 bookframe으로 만든 재조판본입니다.
 
 ## Local preview
 
@@ -34,7 +34,7 @@ python3 -m http.server 4173
 - 공개 도메인: `mes.jisong.dev`
 - 호스팅: Cloudflare Worker 정적 자산 `mes-jisong-dev` (`wrangler.jsonc`)
 - 저장소: `jsbang01357/mes.jisong.dev` (`main`)
-- PDF: `downloads/MESbook.pdf` (25MiB 한도 초과로 `_redirects`가 GitHub 원본으로 연결)
+- PDF: `downloads/MESbook.pdf` (사이트에서 직접 제공, 25MiB 한도 안)
 - 책 원천과 생성 원고: `book/`
 
 정확한 배포 명령은 `DEPLOYMENT.md`를 참고합니다.

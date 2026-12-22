@@ -8,7 +8,7 @@
 
 주소: [https://voicegrape.streamlit.app](https://voicegrape.streamlit.app/)
 
-레포: [https://github.com/MedicalFrame/VoiceGrape](https://github.com/MedicalFrame/VoiceGrape)
+레포: [https://github.com/jsbang01357/Voicegrape](https://github.com/jsbang01357/Voicegrape)
 
 ### # **1) 음성을 신호로 해석하다**
 

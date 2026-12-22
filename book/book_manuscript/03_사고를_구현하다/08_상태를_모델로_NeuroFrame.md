@@ -16,7 +16,7 @@ NeuroFrame은 생산성 앱으로 시작하지 않았습니다. 솔직히 말하
 
 주소: [https://neuroframe.streamlit.cloud](https://neuroframe.streamlit.cloud/)
 
-레포: [https://github.com/MedicalFrame/NeuroFrame](https://github.com/MedicalFrame/NeuroFrame)
+레포: [https://github.com/jsbang01357/Neuroframe](https://github.com/jsbang01357/Neuroframe)
 
 ### # **1) 일정이 아니라 상태를 기록하다**
 

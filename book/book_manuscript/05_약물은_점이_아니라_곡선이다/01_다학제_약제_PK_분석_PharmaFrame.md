@@ -7,7 +7,7 @@
 ![image.png](../../assets/images/pharmaframe_01.png)
 *PharmaFrame 첫 화면*
 
-**레포:** github.com/MedicalFrame/PharmaFrame
+**레포:** github.com/jsbang01357/PharmaFrame
 **개발 기간:** 2026년 5월 15일~
 **형태:** 학술·교육용 개인화 약동학 시뮬레이터
 **스택:** Python, Streamlit, Plotly, YAML, ReportLab, iCalendar

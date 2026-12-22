@@ -114,7 +114,7 @@
 환자는 데이터 포인트가 아니다.
 검사 수치는 환자의 전체 상태를 대신하지 못한다.
 인공지능의 추천은 의사의 판단을 대체하지 못한다.
-시스템은 책임을 대신지지 않는다.
+시스템은 책임을 대신 지지 않는다.
 
 그렇지만 모델은 필요하다.
 
@@ -626,11 +626,11 @@ EMR 텍스트를 데이터로 바꾸는 일. 의료 AI의 추천을 검증 가�
 
 교과서 속 문장이 환자라는 맥락을 만나면서 살아 움직이고, 그 경험이 다시 공부의 방향을 바꿉니다. 그래서 반복은 지루한 재탕이 아니라, 점점 더 선명해지는 재해석에 가깝습니다.
 
-결국 공부는 외운 내용을 쌓아두는 일이 아니라, 같은 내용을 다른 층위에서 다시 바라보는 일이라는 생각이 듭니다. 실습을 통해 저는 암기가 이해로, 이해가 다시 더 깊은 이해로 넘어가는 과정을 처음으로 체감했습니다.
-
 
 
 ### 3) 재암기가 아니라 재구성이다
+
+결국 공부는 외운 내용을 쌓아두는 일이 아니라, 같은 내용을 다른 층위에서 다시 바라보는 일이라는 생각이 듭니다. 실습을 통해 저는 암기가 이해로, 이해가 다시 더 깊은 이해로 넘어가는 과정을 처음으로 체감했습니다.
 
 
 
@@ -698,7 +698,7 @@ EMR 텍스트를 데이터로 바꾸는 일. 의료 AI의 추천을 검증 가�
 
 일련의 과정을 거치며 자연스럽게 정리본을 만들게 되었고, 나중에는 동기들에게 설명하기 위해 PPT까지 제작하게 되었습니다. 강의를 준비하면서 느낀 건, 설명은 이해를 압축하는 과정이라는 점이었습니다. 내가 모호하게 알고 있던 부분을 더 명료화 하여 슬라이드 한 장으로 정리하고, 구조를 명확하고도 간결하게 표현할 수 있었습니다. 아래는 제가 강의한 파일의 링크입니다.
 
-[https://drive.google.com/file/d/1boVPckI9mTgu89BxclFlgS9DWYtZg6If/view?usp=share_link](https://drive.google.com/file/d/1boVPckI9mTgu89BxclFlgS9DWYtZg6If/view?usp=share_link)
+[강의 파일 보기 (Google Drive)](https://drive.google.com/file/d/1boVPckI9mTgu89BxclFlgS9DWYtZg6If/view?usp=share_link)
 
 암기는 여전히 필요합니다.
 
@@ -1289,13 +1289,13 @@ AI를 활용한 공부는 결국 효율의 문제가 아니라 태도의 문제�
 
 사고가 구현되는 과정을 기록하는 공간입니다.
 
-완성된 제품보다
-
-만드는 과정이 더 중요하다고 믿습니다.
-
 
 
 ### 3) 만드는 과정을 기록한다
+
+완성된 제품보다
+
+만드는 과정이 더 중요하다고 믿습니다.
 
 
 
@@ -1309,7 +1309,7 @@ AI를 활용한 공부는 결국 효율의 문제가 아니라 태도의 문제�
 
 아니면 이미 구조를 가진 일일까.
 
-저는 개발자가 아닙니다. 다만 반복을 보면 분해해보고 싶어지는 앤지니어입니다. 이 글은 코드를 설명하려는 게 아니라, 반복되는 사고를 어디까지 구조로 만들 수 있는지에 대한 기록입니다.
+저는 개발자가 아닙니다. 다만 반복을 보면 분해해보고 싶어지는 엔지니어입니다. 이 글은 코드를 설명하려는 게 아니라, 반복되는 사고를 어디까지 구조로 만들 수 있는지에 대한 기록입니다.
 
 
 
@@ -1518,8 +1518,6 @@ HAOS는 저에게 기술 프로젝트가 아니라 사고 구조를 현실에 �
 그 흐름을 한 화면 안에서 이어갈 수 있는 개인 작업대가 필요했습니다. Jisong Cloud 6.0은 그 생각에서 시작한 프로젝트입니다.
 
 Jisong Cloud 6.0 첫 화면
-
-레포: github.com/jsbang01357/jisong_cloud
 
 개발 기간: 2026년 5월~
 
@@ -1883,7 +1881,7 @@ Neuroframe도
 
 주소: [https://voicegrape.streamlit.app](https://voicegrape.streamlit.app/)
 
-레포: [https://github.com/MedicalFrame/VoiceGrape](https://github.com/MedicalFrame/VoiceGrape)
+레포: [https://github.com/jsbang01357/Voicegrape](https://github.com/jsbang01357/Voicegrape)
 
 
 
@@ -1973,7 +1971,7 @@ NeuroFrame은 생산성 앱으로 시작하지 않았습니다. 솔직히 말하
 
 주소: [https://neuroframe.streamlit.cloud](https://neuroframe.streamlit.cloud/)
 
-레포: [https://github.com/MedicalFrame/NeuroFrame](https://github.com/MedicalFrame/NeuroFrame)
+레포: [https://github.com/jsbang01357/Neuroframe](https://github.com/jsbang01357/Neuroframe)
 
 
 
@@ -2112,14 +2110,6 @@ NeuroFrame은
 개인별 대사 특성과 농도 변동을 실시간으로 예측하는 도구는 부족했습니다. 3~6개월 간격의 혈액 검사는 급격한 농도 변화를 충분히 포착하지 못합니다 . 저는 내분비내과에 관심이 많았습니다. 호르몬을 “수치”가 아니라 “함수”로 보고 싶었습니다. 그래서 EstroFrame을 만들게 되었습니다.
 
 주소: [http://estroframe.streamlit.app](http://estroframe.streamlit.app/)
-
-[**EstroFrame**
-
-은 트랜스젠더 여성(MTF) 및 호르몬 대체 요법(HRT)을 진행하는 분들을 위한 입니다.
-
-https://estroframe.streamlit.app/?utm_medium=social](http://estroframe.streamlit.app/)
-
-레포: [https://github.com/JisongFoundation/EstroFrame](https://github.com/JisongFoundation/EstroFrame)
 
 
 
@@ -2406,8 +2396,6 @@ EMR에는 많은 정보가 들어 있습니다. 환자의 증상과 병력, 검�
 주요 기능: EMR 텍스트 정리, 검사 결과 표 변환, 비식별화, Excel/TSV 내보내기 설계 원칙: 원문 텍스트의 서버 의존도를 줄이고, 핵심 처리 로직을 가능한 한 브라우저 안에서 수행
 
 주소: [cleantext.jisong.dev](http://cleantext.jisong.dev/)
-
-레포: [https://github.com/MedicalFrame/Clean_Text](https://github.com/MedicalFrame/Clean_Text)
 
 ![](assets/images/cleantext_01.png)
 
@@ -2697,7 +2685,6 @@ AI에게 환자 정보를 주고 약제를 추천하게 하는 것은 생각보�
 
 *DiaFrame 메인화면*
 
-**레포:** [github.com/MedicalFrame/DiaFrame](https://github.com/MedicalFrame/DiaFrame)
 **개발 기간:** 2026년 6월
 **형태:** 당뇨병 약제 추천 평가용 내분비 CDSS 프로토타입
 **스택:** Python, Streamlit, SQLite, Vertex AI Gemini, Pandas
@@ -2791,7 +2778,7 @@ DiaFrame은 EMR 원문을 읽고 파싱하거나 자유 텍스트를 구조화�
 
 *PharmaFrame 첫 화면*
 
-**레포:** github.com/MedicalFrame/PharmaFrame
+**레포:** github.com/jsbang01357/PharmaFrame
 **개발 기간:** 2026년 5월 15일~
 **형태:** 학술·교육용 개인화 약동학 시뮬레이터
 **스택:** Python, Streamlit, Plotly, YAML, ReportLab, iCalendar
@@ -3260,19 +3247,19 @@ AI를 쓴다는 것은 책임을 외주화하는 게 아니다. 실행은 위임
 
 정답을 자동으로 얻어내기 위해서가 아닙니다. 불확실성을 더 정직하게 다루기 위해서입니다. 모델은 우리가 무엇을 모르는지, 어느 지점에서 오차가 발생하는지, 그리고 초기 예측이 얼마나 빗나갔는지를 객관적인 지표로 보여줍니다. 막연한 직관의 영역에 머물러 있던 판단의 근거를 눈에 보이는 곡선과 수치로 끌어냅니다.
 
-물론 수치 그 자체는 최종적인 답이 될 수 없습니다. 하지만 그 수치와 곡선을 바탕으로 환자에게 현재의 상황과 앞으로의 위험을 '설명'하는 순간, 비로소 데이터는 의미를 갖습니다. AI가 아무리 발달해도 의사를 대체할 수 없는 이유가 바로 여기에 있습니다. AI는 확률을 계산하고 모델은 궤적을 그리지만, 그 불확실성의 무게를 딛고 최종적인 판단을 내리며 그 결과에 책임을 지는 것은 오롯이 사람의 몫입니다. 
-
-의료를 구조화한다고 해서 진료가 차가운 기계적 과정으로 전락하는 것은 결코 아닙니다. 오히려 모델이 제시하는 한계와 오차를 분명히 이해하고, 이를 환자에게 정직하게 설명할 때 의료는 더 인간적이고 따뜻해집니다. "이 약을 쓰면 농도가 이렇게 변할 가능성이 높습니다. 하지만 당신의 신기능을 고려할 때 이런 위험이 있으니, 일정을 이렇게 조절합시다."라는 구체적인 설명은, 막연한 권위식 처방보다 훨씬 더 깊고 단단한 신뢰를 만듭니다.
+물론 수치 그 자체는 최종적인 답이 될 수 없습니다. 하지만 그 수치와 곡선을 바탕으로 환자에게 현재의 상황과 앞으로의 위험을 '설명'하는 순간, 비로소 데이터는 의미를 갖습니다. AI가 아무리 발달해도 의사를 대체할 수 없는 이유가 바로 여기에 있습니다. AI는 확률을 계산하고 모델은 궤적을 그리지만, 그 불확실성의 무게를 딛고 최종적인 판단을 내리며 그 결과에 책임을 지는 것은 오롯이 사람의 몫입니다.
 
 
 
 ### 3) 설명은 신뢰와 책임을 만든다
 
-결국, 판단은 설명될 때 완성됩니다. 모델과 데이터는 그 설명을 더 투명하고 책임감 있게 만들어주는 가장 강력한 도구일 뿐입니다.
+의료를 구조화한다고 해서 진료가 차가운 기계적 과정으로 전락하는 것은 결코 아닙니다. 오히려 모델이 제시하는 한계와 오차를 분명히 이해하고, 이를 환자에게 정직하게 설명할 때 의료는 더 인간적이고 따뜻해집니다. "이 약을 쓰면 농도가 이렇게 변할 가능성이 높습니다. 하지만 당신의 신기능을 고려할 때 이런 위험이 있으니, 일정을 이렇게 조절합시다."라는 구체적인 설명은, 막연한 권위식 처방보다 훨씬 더 깊고 단단한 신뢰를 만듭니다.
 
 
 
 ### 4) 판단은 설명에서 완성된다
+
+결국, 판단은 설명될 때 완성됩니다. 모델과 데이터는 그 설명을 더 투명하고 책임감 있게 만들어주는 가장 강력한 도구일 뿐입니다.
 
 
 
@@ -3823,11 +3810,7 @@ JLPT N1 시험 결과
 
 한자는 따로 정리하지 않으면 끝이 없습니다. 그래서 무작정 외우는 대신 구조로 접근했습니다.
 
-[https://nihongokanji.com](https://nihongokanji.com/%20%EC%82%AC%EC%9D%B4%ED%8A%B8%EB%A5%BC%20%ED%99%9C%EC%9A%A9%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4.%20%ED%95%9C%EC%9E%90%EB%A5%BC%20%EB%B6%80%EC%88%98%20%EB%8B%A8%EC%9C%84%EB%A1%9C%20%EB%82%98%EB%88%A0%20%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B3%A0,%20%EA%B5%AC%EC%A1%B0%EB%A5%BC%20%EC%84%A4%EB%AA%85%ED%95%B4%EC%A4%98%EC%84%9C%20%EC%A2%8B%EC%95%98%EC%8A%B5%EB%8B%88%EB%8B%A4.%20%EB%B9%84%EC%8A%B7%ED%95%9C%20%ED%98%95%ED%83%9C%EB%81%BC%EB%A6%AC%20%EB%AC%B6%EC%96%B4%EB%B3%B4%EB%8B%88%20%EC%95%94%EA%B8%B0%EA%B0%80%20%ED%9B%A8%EC%94%AC%20%EC%88%98%EC%9B%94%ED%95%B4%EC%A1%8C%EC%8A%B5%EB%8B%88%EB%8B%A4.%20%EA%B0%9C%EB%B3%84%20%EA%B8%80%EC%9E%90%EB%A5%BC%20%EC%99%B8%EC%9A%B0%EB%8A%94%20%EA%B2%8C%20%EC%95%84%EB%8B%88%EB%9D%BC,%20%EC%A1%B0%ED%95%A9%EC%9D%84%20%EC%9D%B4%ED%95%B4%ED%95%98%EB%8A%94%20%EB%8A%90%EB%82%8C%EC%9D%B4%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4.)
-
-[**일본어 한자 공부방**
-
-일본어 상용한자의 모든 것을 무료로 자유롭게 공부하실 수 있는 사이트입니다. https://nihongokanji.com](https://nihongokanji.com/)
+일본어 한자 공부방: [nihongokanji.com](https://nihongokanji.com/)
 
 위의 사이트를 활용했습니다. 한자를 부수 단위로 나눠 보여주고, 구조를 설명해줘서 좋았습니다. 비슷한 형태끼리 묶어보니 암기가 훨씬 수월해졌습니다. 개별 글자를 외우는 게 아니라, 조합을 이해하는 느낌이었습니다.
 

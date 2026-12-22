@@ -14,11 +14,12 @@
 
 ## 정적 배포 산출물
 
-`downloads/MESbook.pdf`는 약 79MB로 Cloudflare 정적 자산 파일 한도(25MiB)를 넘습니다. 그래서 PDF는 올리지 않고 `_redirects`로 GitHub 원본 파일에 연결합니다.
+`downloads/MESbook.pdf`는 약 16MB로 Cloudflare 정적 자산 파일 한도(25MiB) 안이라 사이트에서 직접 제공합니다.
 
 ```bash
-mkdir -p tmp/site-dist/assets
-cp index.html styles.css _redirects .nojekyll tmp/site-dist/
+rm -rf tmp/site-dist && mkdir -p tmp/site-dist/assets tmp/site-dist/downloads
+cp index.html styles.css .nojekyll tmp/site-dist/
+cp downloads/MESbook.pdf tmp/site-dist/downloads/
 cp assets/mesbook-cover.jpg tmp/site-dist/assets/
 ```
 

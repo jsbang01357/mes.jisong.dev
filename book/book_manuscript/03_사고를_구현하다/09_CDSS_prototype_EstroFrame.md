@@ -8,14 +8,6 @@
 
 주소: [http://estroframe.streamlit.app](http://estroframe.streamlit.app/)
 
-[**EstroFrame**
-
-은 트랜스젠더 여성(MTF) 및 호르몬 대체 요법(HRT)을 진행하는 분들을 위한 입니다.
-
-https://estroframe.streamlit.app/?utm_medium=social](http://estroframe.streamlit.app/)
-
-레포: [https://github.com/JisongFoundation/EstroFrame](https://github.com/JisongFoundation/EstroFrame)
-
 ### # **1) 농도를 시간 위에 올리다**
 
 ![](../../assets/images/estroframe_01.png)EstroFrame 대시보드

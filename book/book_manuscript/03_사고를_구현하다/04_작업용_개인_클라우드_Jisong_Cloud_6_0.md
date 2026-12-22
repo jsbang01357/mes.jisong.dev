@@ -20,8 +20,6 @@ image.png
 
 Jisong Cloud 6.0 첫 화면
 
-레포: github.com/jsbang01357/jisong_cloud
-
 개발 기간: 2026년 5월~
 
 형태: 개인용 클라우드 작업 환경

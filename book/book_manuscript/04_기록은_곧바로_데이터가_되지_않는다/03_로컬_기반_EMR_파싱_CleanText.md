@@ -28,8 +28,6 @@ EMR에는 많은 정보가 들어 있습니다. 환자의 증상과 병력, 검�
 
 주소: [cleantext.jisong.dev](http://cleantext.jisong.dev/)
 
-레포: [https://github.com/MedicalFrame/Clean_Text](https://github.com/MedicalFrame/Clean_Text)
-
 ![image.png](../../assets/images/cleantext_01.png)CleanText 첫 화면
 
 ### # 1) 서버로 보내면 편하지만, 위험도 커진다

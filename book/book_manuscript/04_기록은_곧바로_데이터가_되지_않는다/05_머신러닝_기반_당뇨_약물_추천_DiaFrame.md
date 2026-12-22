@@ -7,7 +7,6 @@ AI에게 환자 정보를 주고 약제를 추천하게 하는 것은 생각보�
 ![image.png](../../assets/images/diaframe_01.png)
 *DiaFrame 메인화면*
 
-**레포:** [github.com/MedicalFrame/DiaFrame](https://github.com/MedicalFrame/DiaFrame)
 **개발 기간:** 2026년 6월
 **형태:** 당뇨병 약제 추천 평가용 내분비 CDSS 프로토타입
 **스택:** Python, Streamlit, SQLite, Vertex AI Gemini, Pandas
