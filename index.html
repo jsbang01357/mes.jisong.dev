@@ -1,110 +1,237 @@
 <!doctype html>
 <html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="방지송이 펴낸 무료 공개 배포판, 의세계에 전생한 공학자는 자꾸 모델을 만든다."
-    />
-    <meta property="og:title" content="의세계에 전생한 공학자는 자꾸 모델을 만든다" />
-    <meta
-      property="og:description"
-      content="의대생 엔지니어의 의료 구조화 노트. 방지송 펴냄, MIT License 무료 공개 배포판."
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="assets/mesbook-cover.jpg" />
-    <meta name="theme-color" content="#07152f" />
-    <title>의공구 | 방지송</title>
-    <link rel="icon" href="assets/mesbook-cover.jpg" />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <main>
-      <section class="hero" aria-label="의공구 책 소개">
-        <div class="hero-bg" aria-hidden="true"></div>
-        <nav class="topbar" aria-label="사이트 이동">
-          <a class="brand" href="https://jisong.dev/">방지송</a>
-          <div>
-            <a href="#about">책 소개</a>
-            <a href="#license">라이선스</a>
-            <a href="downloads/MESbook.pdf">PDF</a>
-            <a href="https://github.com/jsbang01357/mes.jisong.dev" target="_blank" rel="noreferrer"
-              >GitHub</a
-            >
-          </div>
-        </nav>
-
-        <div class="hero-content">
-          <p class="eyebrow">Jisong Bang · Open Book</p>
-          <h1>의세계에 전생한 공학자는 자꾸 모델을 만든다</h1>
-          <p class="subtitle">의대생 엔지니어의 의료 구조화 노트</p>
-          <p class="lead">
-            공학을 전공한 의대생이 의학이라는 낯선 세계를 구조, 데이터, 모델,
-            AI, 그리고 책임의 언어로 다시 읽어낸 기록입니다.
-          </p>
-          <div class="actions" aria-label="다운로드">
-            <a class="primary" href="downloads/MESbook.pdf" download>PDF 다운로드</a>
-            <a class="secondary" href="#license">배포 조건 보기</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="info-band" id="about">
-        <div class="book-cover">
-          <img src="assets/mesbook-cover.jpg" alt="의세계에 전생한 공학자는 자꾸 모델을 만든다 표지" />
-        </div>
-        <div class="book-info">
-          <p class="eyebrow">About</p>
-          <h2>모델은 정답이 아니라, 판단을 설명하기 위한 구조입니다.</h2>
-          <p>
-            이 책은 단순한 공부법이나 프로젝트 소개가 아닙니다. 의료 데이터를
-            구조화하고, 모델의 한계를 인정하며, 설명 가능한 임상 판단으로 다시
-            돌아오는 과정에 관한 에세이입니다.
-          </p>
-          <dl>
-            <div>
-              <dt>저자</dt>
-              <dd>방지송</dd>
-            </div>
-            <div>
-              <dt>펴낸 곳</dt>
-              <dd>방지송</dd>
-            </div>
-            <div>
-              <dt>판형</dt>
-              <dd>A5 PDF, 229쪽</dd>
-            </div>
-            <div>
-              <dt>파일</dt>
-              <dd>무료 공개 배포판</dd>
-            </div>
-          </dl>
-        </div>
-      </section>
-
-      <section class="license-band" id="license">
-        <div>
-          <p class="eyebrow">License</p>
-          <h2>무료 공개 배포 · MIT License</h2>
-        </div>
-        <p>
-          이 저장소에 포함된 원고, 편집 문서, 빌드 스크립트, 관련 문서는
-          MIT License로 공개합니다. 별도 출처나 라이선스가 표시된 외부 이미지,
-          폰트, 인용 자료는 각 자료의 원저작권과 라이선스 조건을 우선합니다.
-        </p>
-        <ul>
-          <li>읽기, 복사, 수정, 재배포를 허용합니다.</li>
-          <li>저작권 표시와 라이선스 고지는 함께 보존합니다.</li>
-          <li>의료 관련 도구 설명은 연구용 프로토타입 맥락이며 진단과 처방을 대체하지 않습니다.</li>
-        </ul>
-      </section>
-    </main>
-
-    <footer>
-      <span>© 2026 방지송</span>
-      <a href="https://jisong.dev/contact/">jisong.dev</a>
-      <a href="https://github.com/jsbang01357/mes.jisong.dev" target="_blank" rel="noreferrer">GitHub</a>
-    </footer>
-  </body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="방지송이 펴낸 무료 공개 배포판, 의세계에 전생한 공학자는 자꾸 모델을 만든다.">
+<link rel="canonical" href="https://mes.jisong.dev/">
+<meta property="og:title" content="의세계에 전생한 공학자는 자꾸 모델을 만든다">
+<meta property="og:description" content="의대생 엔지니어의 의료 구조화 노트. 방지송 펴냄, MIT License 무료 공개 배포판.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mes.jisong.dev/">
+<meta property="og:image" content="https://mes.jisong.dev/assets/mesbook-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07152f">
+<title>의공구 | 방지송</title>
+<link rel="icon" href="assets/mesbook-cover.jpg">
+<link rel="preload" href="assets/booksite-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="booksite.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://mes.jisong.dev/#book",
+  "name": "의세계에 전생한 공학자는 자꾸 모델을 만든다",
+  "url": "https://mes.jisong.dev/",
+  "inLanguage": "ko",
+  "numberOfPages": 229,
+  "isAccessibleForFree": true,
+  "image": "https://mes.jisong.dev/assets/mesbook-cover.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "방지송",
+    "url": "https://jisong.dev/"
+  },
+  "alternateName": "의공구",
+  "license": "https://opensource.org/license/mit"
+}
+</script>
+</head>
+<body class="bk">
+<a class="j-skip" href="#main">본문으로 건너뛰기</a>
+<header class="bk-header" data-theme="dark">
+<div class="bk-wrap bk-header__row">
+<a class="bk-logo" href="#main"><svg viewBox="0 0 36 36" aria-hidden="true" fill="none" stroke-linecap="round" stroke-width="2.6"><path stroke="currentColor" d="M6 5v25h25"/><path stroke="#5fb0ff" d="M8 27C11 8 15 8 18 14s7 10 13 11"/></svg><span>의공구</span></a>
+<nav class="bk-nav" id="sections" aria-label="사이트 이동">
+<a href="#about">책 소개</a>
+<a href="#contents">목차</a>
+<a href="#license">라이선스</a>
+<a href="downloads/MESbook.pdf">PDF</a>
+<a href="https://github.com/jsbang01357/mes.jisong.dev" target="_blank" rel="noreferrer">GitHub</a>
+</nav>
+<div class="bk-header__side">
+<a class="j-btn j-btn--secondary j-btn--sm" href="downloads/MESbook.pdf" download>PDF 받기</a>
+<button class="bk-menu" type="button" aria-expanded="false" aria-controls="sections" aria-label="메뉴"><span></span><span></span></button>
+</div>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<section class="bk-hero" data-theme="dark" aria-label="의공구 책 소개">
+<div class="bk-wrap bk-hero__grid">
+<div>
+<p class="bk-byline"><span>방지송 지음</span><span>무료 공개 배포판</span></p>
+<h1 data-long>의세계에 전생한 <br>공학자는 자꾸 <br><em>모델</em>을 만든다</h1>
+<p class="bk-subtitle">의대생 엔지니어의 의료 구조화 노트</p>
+<p class="bk-lead">공학을 전공한 의대생이 의학이라는 낯선 세계를 구조, 데이터, 모델, AI, 그리고 책임의 언어로 다시 읽어낸 기록입니다.</p>
+<div class="bk-cta" role="group" aria-label="다운로드">
+<a class="j-btn" href="downloads/MESbook.pdf" download><svg class="bk-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" /></svg>PDF 다운로드</a>
+<a class="j-btn j-btn--secondary" href="#license">배포 조건 보기</a>
+</div>
+</div>
+<div class="bk-stage" role="group" aria-label="표지 둘러보기" style="--spine: #16337c">
+<div class="bk-space">
+<div class="bk-book">
+<img class="bk-book__front" src="assets/cover.webp" width="720" height="1080" alt="의세계에 전생한 공학자는 자꾸 모델을 만든다 표지" fetchpriority="high" draggable="false">
+<div class="bk-book__spine" aria-hidden="true"><span>의세계에 전생한 공학자는 자꾸 모델을 만든다</span><span>방지송</span></div>
+<div class="bk-book__pages" aria-hidden="true"></div>
+<img class="bk-book__back" src="assets/cover-back.webp" width="720" height="1080" alt="의공구 뒷표지" loading="lazy" draggable="false">
+</div>
+<button type="button" class="bk-turn" hidden aria-label="책 돌려 보기" aria-describedby="book-guide" aria-keyshortcuts="ArrowLeft ArrowRight Home End"></button>
+</div>
+<p class="bk-guide" id="book-guide">좌우로 끌거나 눌러 보세요</p>
+<div class="bk-faces" role="group" aria-label="표지 방향" hidden>
+<button type="button" data-face="front" aria-pressed="true">앞표지</button>
+<button type="button" data-face="spine" aria-pressed="false">책등</button>
+<button type="button" data-face="back" aria-pressed="false">뒷표지</button>
+</div>
+</div>
+</div>
+</section>
+<nav class="bk-index" aria-label="빠른 이동">
+<div class="bk-wrap">
+<a href="#about"><small>01</small><strong>책 소개</strong><span aria-hidden="true">↘</span></a>
+<a href="#contents"><small>02</small><strong>목차에서 바로 읽기</strong><span aria-hidden="true">↘</span></a>
+<a href="#license"><small>03</small><strong>MIT License 배포 조건</strong><span aria-hidden="true">↘</span></a>
+</div>
+</nav>
+<section class="bk-block" id="about" aria-labelledby="about-title">
+<div class="bk-wrap bk-split">
+<div>
+<p class="bk-eyebrow">책 소개</p>
+<h2 id="about-title">모델은 정답이 아니라, 판단을 설명하기 위한 구조입니다.</h2>
+<p class="bk-lede">이 책은 단순한 공부법이나 프로젝트 소개가 아닙니다. 의료 데이터를 구조화하고, 모델의 한계를 인정하며, 설명 가능한 임상 판단으로 다시 돌아오는 과정에 관한 에세이입니다.</p>
+</div>
+<dl class="bk-facts">
+<div><dt>저자</dt><dd>방지송</dd></div>
+<div><dt>펴낸 곳</dt><dd>방지송</dd></div>
+<div><dt>판형</dt><dd>A5 PDF, 229쪽</dd></div>
+<div><dt>파일</dt><dd>무료 공개 배포판</dd></div>
+</dl>
+</div>
+</section>
+<section class="bk-block bk-block--soft" id="contents" aria-labelledby="contents-title">
+<div class="bk-wrap bk-split bk-split--index">
+<div>
+<p class="bk-eyebrow">목차</p>
+<h2 id="contents-title">왜 자꾸 모델을 만드는가</h2>
+<p class="bk-lede">장을 누르면 PDF의 해당 쪽이 열립니다.</p>
+</div>
+<div class="bk-toc">
+<a class="bk-toc__single" href="downloads/MESbook.pdf#page=5"><small>프롤로그</small>의세계에 전생했다는 것 <span>5쪽</span></a>
+<details open>
+<summary><small>01</small>왜 자꾸 모델을 만드는가</summary>
+<ol>
+<li><a href="downloads/MESbook.pdf#page=24">1. 의대생이 공학을 놓지 않는 이유 <span>24쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=29">2. 공학적 사고란 무엇인가 <span>29쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=35">3. 나는 왜 모델을 좋아하는가 <span>35쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=39">4. 의료를 구조화한다는 것 <span>39쪽</span></a></li>
+</ol>
+</details>
+<details>
+<summary><small>02</small>구조로 공부하다</summary>
+<ol>
+<li><a href="downloads/MESbook.pdf#page=44">1. 공부를 구조로 바라본다는 것 <span>44쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=45">2. 암기와 이해는 다른 층위 <span>45쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=47">3. 실습은 사고의 전환점 <span>47쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=49">4. 구조화의 힘 <span>49쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=53">5. Anki는 구조 관리 도구 <span>53쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=56">6. AI를 도구로 쓰는 공부 <span>56쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=58">7. 좋은 질문은 무엇일까 <span>58쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=66">8. 가르친다는 것은 구조를 다시 짓는 일이다 <span>66쪽</span></a></li>
+</ol>
+</details>
+<details>
+<summary><small>03</small>사고를 구현하다</summary>
+<ol>
+<li><a href="downloads/MESbook.pdf#page=78">1. 사고를 구현한다는 것 <span>78쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=79">2. 구체화와 자동화 <span>79쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=82">3. 집이 살아있다, HAOS <span>82쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=86">4. 작업용 개인 클라우드, Jisong Cloud 6.0 <span>86쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=94">5. OpenClaw, 그리고 춘식이 <span>94쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=98">6. 모델링과 확률적 판단 <span>98쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=101">7. 감각의 객관화, VoiceGrape <span>101쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=104">8. 상태를 모델로, NeuroFrame <span>104쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=109">9. CDSS prototype, EstroFrame <span>109쪽</span></a></li>
+</ol>
+</details>
+<details>
+<summary><small>04</small>기록은 곧바로 데이터가 되지 않는다</summary>
+<ol>
+<li><a href="downloads/MESbook.pdf#page=114">1. 감각에서 수치로, 수치에서 예측으로 <span>114쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=118">2. 의료 텍스트는 왜 바로 데이터가 되지 않는가 <span>118쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=122">3. 로컬 기반 EMR 파싱, CleanText <span>122쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=128">4. EMR 연구용 파싱, CleanEMR <span>128쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=134">5. 머신러닝 기반 당뇨 약물 추천, DiaFrame <span>134쪽</span></a></li>
+</ol>
+</details>
+<details>
+<summary><small>05</small>약물은 점이 아니라 곡선이다</summary>
+<ol>
+<li><a href="downloads/MESbook.pdf#page=141">1. 다학제 약제 PK 분석, PharmaFrame <span>141쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=149">2. 수술 전 약을 끊는다는 것 <span>149쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=156">3. 모델은 처음부터 맞지 않는다 <span>156쪽</span></a></li>
+</ol>
+</details>
+<details>
+<summary><small>06</small>AI 시대에 살아남는 것</summary>
+<ol>
+<li><a href="downloads/MESbook.pdf#page=164">1. AI에게 일을 맡긴다는 건, 좋은 상사가 되는 일이다 <span>164쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=173">2. 판단은 설명될 때 완성된다 <span>173쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=175">3. 어떤 의사가 될 것인가 <span>175쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=182">4. 임상 디지털 트윈 설계자 <span>182쪽</span></a></li>
+</ol>
+</details>
+<a class="bk-toc__single" href="downloads/MESbook.pdf#page=189"><small>에필로그</small>두 세계를 오가는 마법진 <span>189쪽</span></a>
+<details>
+<summary><small>부록</small>부록</summary>
+<ol>
+<li><a href="downloads/MESbook.pdf#page=198">하루 30분, 1년 반. JLPT N1까지 <span>198쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=201">Obsidian PKM, 연결을 관리하기 <span>201쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=209">도메인을 산다는 것 <span>209쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=216">사고 보조 장치, Antigravity IDE <span>216쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=223">사진도 구조를 보는 일이다 <span>223쪽</span></a></li>
+<li><a href="downloads/MESbook.pdf#page=228">제작 노트: 의공구 Book Pipeline <span>228쪽</span></a></li>
+</ol>
+</details>
+</div>
+</div>
+</section>
+<section class="bk-block" id="license" aria-labelledby="license-title">
+<div class="bk-wrap bk-split">
+<div>
+<p class="bk-eyebrow">라이선스</p>
+<h2 id="license-title">무료 공개 배포 · MIT License</h2>
+<p class="bk-lede">이 저장소에 포함된 원고, 편집 문서, 빌드 스크립트, 관련 문서는 MIT License로 공개합니다. 별도 출처나 라이선스가 표시된 외부 이미지, 폰트, 인용 자료는 각 자료의 원저작권과 라이선스 조건을 우선합니다.</p>
+</div>
+<ul class="bk-list">
+<li>읽기, 복사, 수정, 재배포를 허용합니다.</li>
+<li>저작권 표시와 라이선스 고지는 함께 보존합니다.</li>
+<li>의료 관련 도구 설명은 연구용 프로토타입 맥락이며 진단과 처방을 대체하지 않습니다.</li>
+</ul>
+</div>
+</section>
+<section class="bk-block bk-block--soft" id="author" aria-labelledby="author-title">
+<div class="bk-wrap"><div class="bk-author">
+<img src="assets/jisong.webp" alt="저자 방지송" width="827" height="1063" loading="lazy">
+<div>
+<p class="bk-eyebrow">저자 소개</p>
+<h2 id="author-title">방지송</h2>
+<p class="bk-lede">고려대학교에서 건축사회환경공학을 전공하고 건국대학교 의학전문대학원에서 의학을 공부했습니다. 10년 가까이 학생들을 가르쳤고, 의료 AI 기업을 창업해 진료실에서 쓰는 소프트웨어를 만들고 있습니다.</p>
+<a class="bk-link" href="https://jisong.dev/"><span>방지송 홈페이지</span> <svg class="bk-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M7 5h12v12" /></svg></a>
+</div>
+</div></div>
+</section>
+<section class="bk-block bk-close" data-theme="dark" aria-labelledby="close-title">
+<div class="bk-wrap">
+<h2 id="close-title">의세계에 전생한 공학자는 <br>자꾸 모델을 만든다</h2>
+<p class="bk-lede">A5 PDF, 229쪽 · 무료 공개 배포판</p>
+<div class="bk-cta"><a class="j-btn" href="downloads/MESbook.pdf" download><svg class="bk-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" /></svg>PDF 다운로드</a></div>
+</div>
+</section>
+</main>
+<footer class="bk-footer" data-theme="dark">
+<div class="bk-wrap"><span>© 2026 방지송</span><div><a href="https://jisong.dev/contact/">jisong.dev</a><a href="https://github.com/jsbang01357/mes.jisong.dev" target="_blank" rel="noreferrer">GitHub</a></div></div>
+</footer>
+</body>
 </html>
