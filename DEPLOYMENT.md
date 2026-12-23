@@ -20,7 +20,7 @@
 rm -rf tmp/site-dist && mkdir -p tmp/site-dist/assets tmp/site-dist/downloads
 cp index.html styles.css booksite.js .nojekyll tmp/site-dist/
 cp downloads/MESbook.pdf tmp/site-dist/downloads/
-cp assets/mesbook-cover.jpg assets/cover.webp assets/cover-back.webp assets/jisong.webp assets/booksite-sans.woff2 assets/booksite-sans-LICENSE.txt tmp/site-dist/assets/
+cp assets/mesbook-cover.jpg assets/favicon.png assets/cover.webp assets/cover-back.webp assets/jisong.webp assets/booksite-sans.woff2 assets/booksite-sans-LICENSE.txt tmp/site-dist/assets/
 ```
 
 ## 배포
